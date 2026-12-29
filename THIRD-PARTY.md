@@ -17,6 +17,7 @@ This software uses libraries from the FFmpeg project under the LGPLv2.1.
 Licence: licenses/apache-2.0/
 
 - AndroidX libraries, including Jetpack Compose, Material 3 and DataStore
+- Material Symbols and Material Icons (Google)
 - Kotlin standard library, kotlinx.coroutines, kotlinx.serialization and
   atomicfu (JetBrains)
 - JetBrains annotations
