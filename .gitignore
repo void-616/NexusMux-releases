@@ -14,3 +14,8 @@
 *.pem
 keystore.properties
 local.properties
+
+# FFmpeg build folders
+build/ffmpeg/src/
+build/ffmpeg/build/
+build/ffmpeg/out/
