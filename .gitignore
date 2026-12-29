@@ -1,0 +1,16 @@
+# Release files go on GitHub releases, not in Git
+*.apk
+*.aab
+*.aar
+*.so
+*.zip
+*.tar
+*.tar.*
+
+# Signing keys and local settings must never be committed
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+local.properties
