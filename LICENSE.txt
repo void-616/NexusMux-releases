@@ -1,0 +1,32 @@
+NexusMux licence
+
+Copyright (c) 2026 void-616. All rights reserved.
+
+1. Use
+You may install and use NexusMux free of charge.
+
+2. Sharing
+You may share unmodified official APKs free of charge, together with this
+licence and a link to the releases page:
+https://github.com/void-616/NexusMux-releases/releases
+You may not sell NexusMux.
+
+3. Changes and reverse engineering
+Except as allowed in section 4 or by applicable law, you may not modify,
+decompile or reverse engineer NexusMux.
+
+4. Third-party software
+NexusMux includes third-party software, listed in THIRD-PARTY.md. Those
+components belong to their authors and are covered by their own licences,
+which take priority over this one for those components.
+
+NexusMux uses FFmpeg libraries under the GNU Lesser General Public License
+version 2.1 or later. For your own use, you may modify NexusMux to use a
+modified or replacement version of those libraries, and you may reverse
+engineer NexusMux as needed to debug such changes.
+
+5. No warranty
+NexusMux is provided "as is", without warranty of any kind. Keep your original
+files until you have checked the output. To the extent the law allows, void-616
+is not liable for any loss or damage, including lost or damaged files, arising
+from the use of NexusMux.
