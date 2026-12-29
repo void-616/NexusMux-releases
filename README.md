@@ -1,10 +1,49 @@
-# NexusMux downloads
+<p align="center">
+  <img src="docs/images/nexusmux-logo.png" width="160" alt="NexusMux logo">
+</p>
 
-NexusMux is a free Android app for muxing video files.
+<h1 align="center">NexusMux</h1>
 
-No release has been published yet. When there is one, the APKs will be on this
-repository's Releases page, together with the source code and build details
-for the third-party libraries that require it.
+<p align="center">A free Android app for adding, removing and editing the tracks in video files, without re-encoding.</p>
 
-NexusMux's own source code is not published here. Third-party libraries belong
-to their authors and keep their own licences.
+## Features
+
+**Mux**
+- Add, remove and reorder video, audio and subtitle tracks, including tracks from other files
+- Edit track language and name, and the default and forced flags
+- Delay audio or subtitle tracks, earlier or later
+- Edit chapters and add attachments
+
+**Inspect**
+- A detailed report on a file and its tracks, which you can copy or save
+
+**Merge (experimental)**
+- Join files end to end
+
+Video and audio are copied as they are, so there is no quality loss. Output is saved as MKV.
+
+## Privacy
+
+NexusMux does not ask for internet or storage access. It opens only the files you pick.
+
+## Download
+
+The first release is coming soon. APKs will be on the
+[Releases page](https://github.com/void-616/NexusMux-releases/releases).
+
+NexusMux needs Android 10 or newer.
+
+| APK | For |
+|---|---|
+| `arm64-v8a` | Most current phones |
+| `armeabi-v7a` | Older 32-bit phones |
+| `x86_64` | Emulators and x86 devices |
+| `universal` | All of the above, if you are unsure (larger) |
+
+## Licence
+
+NexusMux is free to use and closed source. See [LICENSE.txt](LICENSE.txt).
+
+This software uses libraries from the FFmpeg project under the LGPLv2.1.
+All third-party components are listed in [THIRD-PARTY.md](THIRD-PARTY.md), and
+the source code that their licences require is attached to each release.
