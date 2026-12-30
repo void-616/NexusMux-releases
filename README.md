@@ -22,6 +22,18 @@
 
 Video and audio are copied as they are, so there is no quality loss. Output is saved as MKV.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/images/screenshots/home.jpg" width="200" alt="Home">
+  <img src="docs/images/screenshots/mux-sources.jpg" width="200" alt="Mux sources">
+  <img src="docs/images/screenshots/mux-tracks.jpg" width="200" alt="Mux tracks">
+  <img src="docs/images/screenshots/merge-sources.jpg" width="200" alt="Merge sources">
+  <img src="docs/images/screenshots/merge-tracks.jpg" width="200" alt="Merge tracks">
+  <img src="docs/images/screenshots/merge-output.jpg" width="200" alt="Merge output">
+  <img src="docs/images/screenshots/settings.jpg" width="200" alt="Settings">
+</p>
+
 ## Privacy
 
 NexusMux does not ask for internet or storage access. It opens only the files you pick.
