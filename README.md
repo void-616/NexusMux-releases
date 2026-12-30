@@ -17,7 +17,7 @@
 **Inspect**
 - A detailed report on a file and its tracks, which you can copy or save
 
-**Merge (experimental)**
+**Merge**
 - Join files end to end
 
 Video and audio are copied as they are, so there is no quality loss. Output is saved as MKV.
@@ -40,17 +40,17 @@ NexusMux does not ask for internet or storage access. It opens only the files yo
 
 ## Download
 
-The first release is coming soon. APKs will be on the
+All files are also on the
 [Releases page](https://github.com/void-616/NexusMux-releases/releases).
 
 NexusMux needs Android 10 or newer.
 
-| APK | For |
-|---|---|
-| `arm64-v8a` | Most current phones |
-| `armeabi-v7a` | Older 32-bit phones |
-| `x86_64` | Emulators and x86 devices |
-| `universal` | All of the above, if you are unsure (larger) |
+| APK | For | Download |
+|---|---|---|
+| `arm64-v8a` | Most current phones | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.0/nexusmux-arm64-v8a-v0.1.0.apk) |
+| `armeabi-v7a` | Older 32-bit phones | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.0/nexusmux-armeabi-v7a-v0.1.0.apk) |
+| `x86_64` | Emulators and x86 devices | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.0/nexusmux-x86_64-v0.1.0.apk) |
+| `universal` | All of the above, if you are unsure (larger) | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.0/nexusmux-universal-v0.1.0.apk) |
 
 ## Licence
 
