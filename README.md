@@ -47,10 +47,10 @@ NexusMux needs Android 10 or newer.
 
 | APK | For | Download |
 |---|---|---|
-| `arm64-v8a` | Most current phones | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.0/nexusmux-arm64-v8a-v0.1.0.apk) |
-| `armeabi-v7a` | Older 32-bit phones | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.0/nexusmux-armeabi-v7a-v0.1.0.apk) |
-| `x86_64` | Emulators and x86 devices | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.0/nexusmux-x86_64-v0.1.0.apk) |
-| `universal` | All of the above, if you are unsure (larger) | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.0/nexusmux-universal-v0.1.0.apk) |
+| `arm64-v8a` | Most current phones | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.1/nexusmux-arm64-v8a-v0.1.1.apk) |
+| `armeabi-v7a` | Older 32-bit phones | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.1/nexusmux-armeabi-v7a-v0.1.1.apk) |
+| `x86_64` | Emulators and x86 devices | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.1/nexusmux-x86_64-v0.1.1.apk) |
+| `universal` | All of the above, if you are unsure (larger) | [Stable](https://github.com/void-616/NexusMux-releases/releases/download/v0.1.1/nexusmux-universal-v0.1.1.apk) |
 
 ## Licence
 
